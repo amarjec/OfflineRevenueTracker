@@ -23,6 +23,9 @@
       "eas": {
         "projectId": "0ef3dc5f-5b8a-4c0c-b4a7-eabfede3f633"
       }
-    }
+    },
+    "plugins": [
+      "./withAndroidForceCore.js"
+    ]
   }
 }
