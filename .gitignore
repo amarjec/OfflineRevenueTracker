@@ -1,1 +1,5 @@
-node_modules
+node_modules/
+.npm-local-cache/
+.expo/
+android/
+ios/
